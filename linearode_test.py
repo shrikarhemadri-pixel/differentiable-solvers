@@ -41,5 +41,5 @@ def K(x, K0):
     Returns:
         float: dependent variable
     """
-    return jnp.e**K0 * jnp.exp(jnp.e, (-0.5 * x**2))
+    return K0 * jnp.exp((-0.5 * x**2))
 

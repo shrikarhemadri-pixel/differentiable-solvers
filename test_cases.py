@@ -21,7 +21,7 @@ def test_case_one(steps):
         x_new = x + 0.1
 
         dk = linearode_test.func(k, x)
-        k_values.append(euler_k)
+        k_values.append(k)
         x_values.append(x)
 
         dk_values.append(dk)
