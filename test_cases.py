@@ -3,7 +3,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 
 def test_case_one(steps):
-    """_summary_
+    """Running an euler loop for a certain number of steps
 
     Args:
         steps (int): number of times the euler step is repeated
